@@ -1,3 +1,4 @@
 fonttools>=4.50
 brotli
 shapely==2.2.0
+ufoLib2

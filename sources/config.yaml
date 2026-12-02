@@ -1,0 +1,7 @@
+sources:
+  - ufo/KalemKesik-Regular.ufo
+  - ufo/KalemKontrast-Regular.ufo
+  - ufo/KalemLokum-Regular.ufo
+  - ufo/KalemSerit-Regular.ufo
+buildVariable: false
+buildOTF: false

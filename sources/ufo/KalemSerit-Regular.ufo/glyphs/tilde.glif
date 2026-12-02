@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tilde" format="2">
+  <advance width="489"/>
+  <unicode hex="02DC"/>
+  <outline>
+    <contour>
+      <point x="59" y="885" type="line"/>
+      <point x="56" y="860" type="line"/>
+      <point x="153" y="848" type="line"/>
+      <point x="157" y="864" type="line"/>
+      <point x="164" y="872" type="line"/>
+      <point x="169" y="874" type="line"/>
+      <point x="180" y="874" type="line"/>
+      <point x="185" y="872" type="line"/>
+      <point x="192" y="864" type="line"/>
+      <point x="194" y="859" type="line"/>
+      <point x="227" y="610" type="line"/>
+      <point x="236" y="609" type="line"/>
+      <point x="275" y="770" type="line"/>
+      <point x="284" y="767" type="line"/>
+      <point x="315" y="763" type="line"/>
+      <point x="345" y="767" type="line"/>
+      <point x="374" y="779" type="line"/>
+      <point x="399" y="798" type="line"/>
+      <point x="418" y="822" type="line"/>
+      <point x="430" y="851" type="line"/>
+      <point x="433" y="876" type="line"/>
+      <point x="336" y="888" type="line"/>
+      <point x="332" y="872" type="line"/>
+      <point x="325" y="864" type="line"/>
+      <point x="315" y="861" type="line"/>
+      <point x="304" y="864" type="line"/>
+      <point x="297" y="872" type="line"/>
+      <point x="235" y="1022" type="line"/>
+      <point x="221" y="963" type="line"/>
+      <point x="205" y="969" type="line"/>
+      <point x="175" y="973" type="line"/>
+      <point x="144" y="969" type="line"/>
+      <point x="115" y="957" type="line"/>
+      <point x="90" y="938" type="line"/>
+      <point x="71" y="914" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Acircumflex" format="2">
+  <advance width="893"/>
+  <unicode hex="00C2"/>
+  <unicode hex="00E2"/>
+  <outline>
+    <contour>
+      <point x="808" y="33" type="line"/>
+      <point x="837" y="44" type="line"/>
+      <point x="575" y="700" type="line"/>
+      <point x="541" y="700" type="line"/>
+    </contour>
+    <contour>
+      <point x="782" y="22" type="line"/>
+      <point x="511" y="700" type="line"/>
+      <point x="480" y="700" type="line"/>
+      <point x="755" y="11" type="line"/>
+      <point x="726" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="302" y="178" type="line"/>
+      <point x="591" y="178" type="line"/>
+      <point x="662" y="0" type="line"/>
+      <point x="693" y="0" type="line"/>
+      <point x="607" y="214" type="line"/>
+      <point x="607" y="207" type="line"/>
+      <point x="285" y="207" type="line"/>
+      <point x="285" y="214" type="line"/>
+      <point x="200" y="0" type="line"/>
+      <point x="231" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="261" y="0" type="line"/>
+      <point x="295" y="0" type="line"/>
+      <point x="342" y="119" type="line"/>
+      <point x="551" y="119" type="line"/>
+      <point x="598" y="0" type="line"/>
+      <point x="632" y="0" type="line"/>
+      <point x="572" y="150" type="line"/>
+      <point x="321" y="150" type="line"/>
+    </contour>
+    <contour>
+      <point x="355" y="791" type="line"/>
+      <point x="446" y="883" type="line"/>
+      <point x="538" y="791" type="line"/>
+      <point x="607" y="861" type="line"/>
+      <point x="446" y="1021" type="line"/>
+      <point x="286" y="861" type="line"/>
+    </contour>
+    <contour>
+      <point x="586" y="269" type="line"/>
+      <point x="446" y="617" type="line"/>
+      <point x="307" y="269" type="line"/>
+    </contour>
+    <contour>
+      <point x="350" y="298" type="line"/>
+      <point x="446" y="540" type="line"/>
+      <point x="543" y="298" type="line"/>
+    </contour>
+    <contour>
+      <point x="392" y="326" type="line"/>
+      <point x="501" y="326" type="line"/>
+      <point x="446" y="463" type="line"/>
+    </contour>
+    <contour>
+      <point x="456" y="357" type="line"/>
+      <point x="437" y="357" type="line"/>
+      <point x="446" y="380" type="line"/>
+    </contour>
+    <contour>
+      <point x="413" y="700" type="line"/>
+      <point x="382" y="700" type="line"/>
+      <point x="111" y="22" type="line"/>
+      <point x="166" y="0" type="line"/>
+      <point x="138" y="11" type="line"/>
+    </contour>
+    <contour>
+      <point x="85" y="33" type="line"/>
+      <point x="352" y="700" type="line"/>
+      <point x="318" y="700" type="line"/>
+      <point x="56" y="44" type="line"/>
+    </contour>
+  </outline>
+</glyph>

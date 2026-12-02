@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="semicolon" format="2">
+  <advance width="373"/>
+  <unicode hex="003B"/>
+  <outline>
+    <contour>
+      <point x="119" y="16" type="line"/>
+      <point x="56" y="-180" type="line"/>
+      <point x="57" y="-182" type="line"/>
+      <point x="253" y="-45" type="line"/>
+      <point x="317" y="153" type="line"/>
+      <point x="315" y="153" type="line"/>
+    </contour>
+    <contour>
+      <point x="312" y="409" type="line"/>
+      <point x="312" y="431" type="line"/>
+      <point x="308" y="452" type="line"/>
+      <point x="300" y="471" type="line"/>
+      <point x="288" y="489" type="line"/>
+      <point x="273" y="504" type="line"/>
+      <point x="255" y="516" type="line"/>
+      <point x="235" y="524" type="line"/>
+      <point x="214" y="528" type="line"/>
+      <point x="193" y="528" type="line"/>
+      <point x="172" y="524" type="line"/>
+      <point x="153" y="516" type="line"/>
+      <point x="135" y="504" type="line"/>
+      <point x="120" y="489" type="line"/>
+      <point x="108" y="471" type="line"/>
+      <point x="100" y="451" type="line"/>
+      <point x="96" y="431" type="line"/>
+      <point x="96" y="409" type="line"/>
+      <point x="100" y="388" type="line"/>
+      <point x="108" y="369" type="line"/>
+      <point x="120" y="351" type="line"/>
+      <point x="135" y="336" type="line"/>
+      <point x="153" y="324" type="line"/>
+      <point x="172" y="316" type="line"/>
+      <point x="193" y="312" type="line"/>
+      <point x="215" y="312" type="line"/>
+      <point x="235" y="316" type="line"/>
+      <point x="255" y="324" type="line"/>
+      <point x="273" y="336" type="line"/>
+      <point x="288" y="351" type="line"/>
+      <point x="300" y="369" type="line"/>
+      <point x="308" y="389" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="AE" format="2">
+  <advance width="1112"/>
+  <unicode hex="00C6"/>
+  <unicode hex="00E6"/>
+  <outline>
+    <contour>
+      <point x="1055" y="70" type="line"/>
+      <point x="608" y="70" type="line"/>
+      <point x="608" y="294" type="line"/>
+      <point x="776" y="294" type="line"/>
+      <point x="972" y="432" type="line"/>
+      <point x="970" y="434" type="line"/>
+      <point x="608" y="434" type="line"/>
+      <point x="608" y="630" type="line"/>
+      <point x="860" y="630" type="line"/>
+      <point x="959" y="700" type="line"/>
+      <point x="506" y="700" type="line"/>
+      <point x="410" y="633" type="line"/>
+      <point x="56" y="0" type="line"/>
+      <point x="119" y="0" type="line"/>
+      <point x="215" y="67" type="line"/>
+      <point x="272" y="168" type="line"/>
+      <point x="410" y="168" type="line"/>
+      <point x="410" y="0" type="line"/>
+      <point x="959" y="0" type="line"/>
+      <point x="1055" y="67" type="line"/>
+    </contour>
+    <contour>
+      <point x="354" y="307" type="line"/>
+      <point x="347" y="303" type="line"/>
+      <point x="410" y="415" type="line"/>
+      <point x="410" y="308" type="line"/>
+    </contour>
+  </outline>
+</glyph>

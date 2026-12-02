@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="exclamdown" format="2">
+  <advance width="329"/>
+  <unicode hex="00A1"/>
+  <outline>
+    <contour>
+      <point x="272" y="465" type="line"/>
+      <point x="272" y="487" type="line"/>
+      <point x="268" y="508" type="line"/>
+      <point x="260" y="527" type="line"/>
+      <point x="248" y="545" type="line"/>
+      <point x="233" y="560" type="line"/>
+      <point x="216" y="572" type="line"/>
+      <point x="196" y="580" type="line"/>
+      <point x="175" y="584" type="line"/>
+      <point x="154" y="584" type="line"/>
+      <point x="133" y="580" type="line"/>
+      <point x="113" y="572" type="line"/>
+      <point x="96" y="560" type="line"/>
+      <point x="81" y="545" type="line"/>
+      <point x="69" y="527" type="line"/>
+      <point x="61" y="507" type="line"/>
+      <point x="57" y="487" type="line"/>
+      <point x="57" y="465" type="line"/>
+      <point x="61" y="444" type="line"/>
+      <point x="69" y="425" type="line"/>
+      <point x="81" y="407" type="line"/>
+      <point x="96" y="392" type="line"/>
+      <point x="113" y="380" type="line"/>
+      <point x="133" y="372" type="line"/>
+      <point x="154" y="368" type="line"/>
+      <point x="175" y="368" type="line"/>
+      <point x="196" y="372" type="line"/>
+      <point x="216" y="380" type="line"/>
+      <point x="233" y="392" type="line"/>
+      <point x="248" y="407" type="line"/>
+      <point x="260" y="425" type="line"/>
+      <point x="268" y="445" type="line"/>
+    </contour>
+    <contour>
+      <point x="66" y="226" type="line"/>
+      <point x="66" y="-236" type="line"/>
+      <point x="67" y="-238" type="line"/>
+      <point x="263" y="-100" type="line"/>
+      <point x="263" y="363" type="line"/>
+      <point x="261" y="363" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zdotaccent" format="2">
+  <advance width="899"/>
+  <unicode hex="017B"/>
+  <unicode hex="017C"/>
+  <outline>
+    <contour>
+      <point x="674" y="0" type="line"/>
+      <point x="674" y="143" type="line"/>
+      <point x="486" y="143" type="line"/>
+      <point x="843" y="700" type="line"/>
+      <point x="226" y="700" type="line"/>
+      <point x="226" y="557" type="line"/>
+      <point x="413" y="557" type="line"/>
+      <point x="56" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="511" y="870" type="line"/>
+      <point x="513" y="882" type="line"/>
+      <point x="511" y="894" type="line"/>
+      <point x="508" y="906" type="line"/>
+      <point x="502" y="917" type="line"/>
+      <point x="494" y="927" type="line"/>
+      <point x="485" y="934" type="line"/>
+      <point x="474" y="940" type="line"/>
+      <point x="462" y="944" type="line"/>
+      <point x="450" y="945" type="line"/>
+      <point x="437" y="944" type="line"/>
+      <point x="425" y="940" type="line"/>
+      <point x="415" y="934" type="line"/>
+      <point x="405" y="927" type="line"/>
+      <point x="397" y="917" type="line"/>
+      <point x="391" y="906" type="line"/>
+      <point x="388" y="894" type="line"/>
+      <point x="387" y="882" type="line"/>
+      <point x="388" y="870" type="line"/>
+      <point x="391" y="858" type="line"/>
+      <point x="397" y="847" type="line"/>
+      <point x="405" y="837" type="line"/>
+      <point x="415" y="830" type="line"/>
+      <point x="425" y="824" type="line"/>
+      <point x="437" y="820" type="line"/>
+      <point x="450" y="819" type="line"/>
+      <point x="462" y="820" type="line"/>
+      <point x="474" y="824" type="line"/>
+      <point x="485" y="830" type="line"/>
+      <point x="494" y="837" type="line"/>
+      <point x="502" y="847" type="line"/>
+      <point x="508" y="858" type="line"/>
+    </contour>
+  </outline>
+</glyph>

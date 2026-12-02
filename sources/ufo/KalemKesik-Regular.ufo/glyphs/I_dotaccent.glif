@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Idotaccent" format="2">
+  <advance width="398"/>
+  <unicode hex="0130"/>
+  <outline>
+    <contour>
+      <point x="56" y="0" type="line"/>
+      <point x="342" y="0" type="line"/>
+      <point x="342" y="700" type="line"/>
+      <point x="56" y="700" type="line"/>
+    </contour>
+    <contour>
+      <point x="261" y="870" type="line"/>
+      <point x="262" y="882" type="line"/>
+      <point x="261" y="894" type="line"/>
+      <point x="257" y="906" type="line"/>
+      <point x="251" y="917" type="line"/>
+      <point x="243" y="927" type="line"/>
+      <point x="234" y="934" type="line"/>
+      <point x="223" y="940" type="line"/>
+      <point x="211" y="944" type="line"/>
+      <point x="199" y="945" type="line"/>
+      <point x="187" y="944" type="line"/>
+      <point x="175" y="940" type="line"/>
+      <point x="164" y="934" type="line"/>
+      <point x="154" y="927" type="line"/>
+      <point x="146" y="917" type="line"/>
+      <point x="141" y="906" type="line"/>
+      <point x="137" y="894" type="line"/>
+      <point x="136" y="882" type="line"/>
+      <point x="137" y="870" type="line"/>
+      <point x="141" y="858" type="line"/>
+      <point x="146" y="847" type="line"/>
+      <point x="154" y="837" type="line"/>
+      <point x="164" y="830" type="line"/>
+      <point x="175" y="824" type="line"/>
+      <point x="187" y="820" type="line"/>
+      <point x="199" y="819" type="line"/>
+      <point x="211" y="820" type="line"/>
+      <point x="223" y="824" type="line"/>
+      <point x="234" y="830" type="line"/>
+      <point x="243" y="837" type="line"/>
+      <point x="251" y="847" type="line"/>
+      <point x="257" y="858" type="line"/>
+    </contour>
+  </outline>
+</glyph>

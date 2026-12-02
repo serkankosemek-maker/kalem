@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ldot" format="2">
+  <advance width="674"/>
+  <unicode hex="013F"/>
+  <unicode hex="0140"/>
+  <outline>
+    <contour>
+      <point x="617" y="70" type="line"/>
+      <point x="254" y="70" type="line"/>
+      <point x="254" y="700" type="line"/>
+      <point x="152" y="700" type="line"/>
+      <point x="56" y="633" type="line"/>
+      <point x="56" y="0" type="line"/>
+      <point x="521" y="0" type="line"/>
+      <point x="617" y="67" type="line"/>
+    </contour>
+    <contour>
+      <point x="483" y="319" type="line"/>
+      <point x="487" y="339" type="line"/>
+      <point x="487" y="361" type="line"/>
+      <point x="483" y="382" type="line"/>
+      <point x="475" y="401" type="line"/>
+      <point x="463" y="419" type="line"/>
+      <point x="448" y="434" type="line"/>
+      <point x="430" y="446" type="line"/>
+      <point x="410" y="454" type="line"/>
+      <point x="389" y="458" type="line"/>
+      <point x="368" y="458" type="line"/>
+      <point x="347" y="454" type="line"/>
+      <point x="328" y="446" type="line"/>
+      <point x="310" y="434" type="line"/>
+      <point x="295" y="419" type="line"/>
+      <point x="283" y="401" type="line"/>
+      <point x="275" y="381" type="line"/>
+      <point x="271" y="361" type="line"/>
+      <point x="271" y="339" type="line"/>
+      <point x="275" y="318" type="line"/>
+      <point x="283" y="299" type="line"/>
+      <point x="295" y="281" type="line"/>
+      <point x="310" y="266" type="line"/>
+      <point x="328" y="254" type="line"/>
+      <point x="347" y="246" type="line"/>
+      <point x="368" y="242" type="line"/>
+      <point x="390" y="242" type="line"/>
+      <point x="410" y="246" type="line"/>
+      <point x="430" y="254" type="line"/>
+      <point x="448" y="266" type="line"/>
+      <point x="463" y="281" type="line"/>
+      <point x="475" y="299" type="line"/>
+    </contour>
+  </outline>
+</glyph>

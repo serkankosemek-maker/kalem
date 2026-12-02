@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hyphen" format="2">
+  <advance width="576"/>
+  <unicode hex="002D"/>
+  <outline>
+    <contour>
+      <point x="57" y="245" type="line"/>
+      <point x="324" y="245" type="line"/>
+      <point x="520" y="384" type="line"/>
+      <point x="252" y="385" type="line"/>
+      <point x="57" y="248" type="line"/>
+    </contour>
+  </outline>
+</glyph>
